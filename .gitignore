@@ -1,0 +1,38 @@
+
+# Cache Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Ambiente virtual
+.venv/
+venv/
+
+# Configuracoes locais
+*.json
+*.ini
+.env
+.env.*
+*.key
+*.pem
+
+# Logs e backups
+logs/
+backups/
+backup*/
+*.log
+*.zip
+
+# Bancos locais
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.db
+
+# IDE
+.vscode/
+.idea/
+
+# Windows
+Thumbs.db
+Desktop.ini

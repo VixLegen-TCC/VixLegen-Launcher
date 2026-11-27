@@ -1,0 +1,16 @@
+test_base_schema (test_launcher.Tests.test_base_schema) ... ok
+test_busy_ports (test_launcher.Tests.test_busy_ports) ... ok
+test_db_name (test_launcher.Tests.test_db_name) ... ok
+test_restore_refuses_existing_index (test_launcher.Tests.test_restore_refuses_existing_index) ... ok
+test_restore_refuses_nonempty_database (test_launcher.Tests.test_restore_refuses_nonempty_database) ... ok
+test_sql_merge (test_launcher.Tests.test_sql_merge) ... ok
+test_sqlite_backup (test_launcher.Tests.test_sqlite_backup) ... ok
+test_sqlite_missing (test_launcher.Tests.test_sqlite_missing) ... ok
+test_static (test_launcher.Tests.test_static) ... ok
+test_static_server_real (test_launcher.Tests.test_static_server_real) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.761s
+
+OK
+Tkinter GUI smoke: OK
