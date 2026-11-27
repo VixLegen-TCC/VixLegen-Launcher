@@ -1,8 +1,0 @@
-config-local.json
-Logs/
-Backups/
-__pycache__/
-*.partial
-Frontend/
-Backend/
-IA/
