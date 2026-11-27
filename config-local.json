@@ -1,0 +1,13 @@
+{
+  "frontend": "C:/Users/USER/Frontend-VIx",
+  "backend": "C:/Users/USER/IdeaProjects/Backend-VixLegen/ProjetoVixLegen1.0-master/ProjetoVixLegen1.0",
+  "ia": "C:\\Users\\USER\\Documents\\Ollama\\rag-juridico-ollama",
+  "python": "",
+  "java": "C:/Users/USER/.jdks/temurin-26.0.2.1/bin/java.exe",
+  "maven": "C:/Program Files/JetBrains/IntelliJ IDEA Community Edition 2024.3.4.1/plugins/maven/lib/maven3/bin/mvn.cmd",
+  "mysql": "C:\\Program Files\\MySQL\\MySQL Server 8.0\\bin\\mysql.exe",
+  "ollama": "C:\\Users\\USER\\AppData\\Local\\Programs\\Ollama\\ollama.EXE",
+  "db": "VixLegenDB",
+  "user": "root",
+  "service": "MySQL80"
+}
